@@ -1,0 +1,208 @@
+2026-07-03 13:20:25.802 | INFO     | __main__:main:41 - Starting system | exercise=squat | source=0
+2026-07-03 13:20:25.803 | INFO     | core.pipeline:__init__:25 - Initializing modules...
+2026-07-03 13:20:25.803 | INFO     | core.pose_estimator:__init__:22 - Loading pose model: yolov8n-pose.pt
+2026-07-03 13:20:26.784 | INFO     | core.pose_estimator:__init__:25 - Pose model ready.
+2026-07-03 13:20:26.784 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 13:20:30.363 | INFO     | feedback.feedback_engine:_init_tts:44 - TTS engine initialized.
+2026-07-03 13:20:30.363 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 13:20:30.366 | INFO     | data.session_logger:_init_db:59 - Session started: id=1, exercise=squat
+2026-07-03 13:20:30.529 | ERROR    | core.pipeline:run:42 - Cannot open video source: 0
+2026-07-03 13:20:34.260 | INFO     | __main__:main:41 - Starting system | exercise=squat | source=0
+2026-07-03 13:20:34.260 | INFO     | core.pipeline:__init__:25 - Initializing modules...
+2026-07-03 13:20:34.260 | INFO     | core.pose_estimator:__init__:22 - Loading pose model: yolov8n-pose.pt
+2026-07-03 13:20:34.307 | INFO     | core.pose_estimator:__init__:25 - Pose model ready.
+2026-07-03 13:20:34.308 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 13:20:36.155 | INFO     | feedback.feedback_engine:_init_tts:44 - TTS engine initialized.
+2026-07-03 13:20:36.156 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 13:20:36.159 | INFO     | data.session_logger:_init_db:59 - Session started: id=2, exercise=squat
+2026-07-03 13:20:36.310 | ERROR    | core.pipeline:run:42 - Cannot open video source: 0
+2026-07-03 13:21:44.257 | INFO     | __main__:main:41 - Starting system | exercise=squat | source=0
+2026-07-03 13:21:44.257 | INFO     | core.pipeline:__init__:25 - Initializing modules...
+2026-07-03 13:21:44.258 | INFO     | core.pose_estimator:__init__:22 - Loading pose model: yolov8n-pose.pt
+2026-07-03 13:21:44.291 | INFO     | core.pose_estimator:__init__:25 - Pose model ready.
+2026-07-03 13:21:44.291 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 13:21:45.849 | INFO     | feedback.feedback_engine:_init_tts:44 - TTS engine initialized.
+2026-07-03 13:21:45.852 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 13:21:45.856 | INFO     | data.session_logger:_init_db:59 - Session started: id=3, exercise=squat
+2026-07-03 13:21:47.448 | INFO     | core.pipeline:run:45 - Pipeline running. Press Q to quit, S to switch exercise.
+2026-07-03 13:37:00.079 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 13:37:00.080 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 13:37:22.532 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 1
+2026-07-03 14:14:00.730 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 14:14:00.731 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 14:14:20.458 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 1
+2026-07-03 14:14:23.721 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 2
+2026-07-03 14:14:29.277 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 3
+2026-07-03 14:14:49.145 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 4
+2026-07-03 14:15:22.789 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 5
+2026-07-03 14:15:32.919 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 6
+2026-07-03 14:15:37.289 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 7
+2026-07-03 14:15:40.072 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: pushup
+2026-07-03 14:15:40.072 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'left_elbow' | up>155° down<95°
+2026-07-03 14:15:41.712 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 1
+2026-07-03 14:15:42.952 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 2
+2026-07-03 14:15:45.342 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 3
+2026-07-03 14:15:47.446 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 4
+2026-07-03 14:15:54.235 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 5
+2026-07-03 14:15:59.063 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 6
+2026-07-03 14:16:02.707 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 7
+2026-07-03 14:16:09.399 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 8
+2026-07-03 14:16:12.176 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 9
+2026-07-03 14:16:26.727 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 10
+2026-07-03 14:16:27.392 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 11
+2026-07-03 14:16:40.245 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 12
+2026-07-03 14:17:56.773 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 13
+2026-07-03 14:17:57.234 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 14
+2026-07-03 14:18:04.365 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 15
+2026-07-03 14:18:17.592 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 16
+2026-07-03 14:18:26.715 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 17
+2026-07-03 14:18:37.416 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 18
+2026-07-03 14:24:02.891 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 19
+2026-07-03 14:24:03.262 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 20
+2026-07-03 14:24:06.395 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 21
+2026-07-03 14:24:07.432 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 22
+2026-07-03 14:24:10.269 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 23
+2026-07-03 14:24:11.992 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 24
+2026-07-03 14:24:12.793 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 25
+2026-07-03 14:24:13.290 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 26
+2026-07-03 14:24:15.321 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 27
+2026-07-03 14:24:17.785 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 28
+2026-07-03 14:24:18.660 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 29
+2026-07-03 14:24:19.639 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 30
+2026-07-03 14:24:21.669 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 31
+2026-07-03 14:24:27.701 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 32
+2026-07-03 14:24:30.627 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 33
+2026-07-03 14:24:30.971 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 34
+2026-07-03 14:24:31.655 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 35
+2026-07-03 14:24:32.682 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 36
+2026-07-03 14:24:35.603 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 37
+2026-07-03 14:24:36.869 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 38
+2026-07-03 14:24:38.568 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 39
+2026-07-03 14:24:45.427 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 40
+2026-07-03 14:24:49.326 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 41
+2026-07-03 14:24:50.524 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 42
+2026-07-03 14:24:52.224 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 43
+2026-07-03 14:24:54.626 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 44
+2026-07-03 14:24:56.592 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 45
+2026-07-03 14:24:57.086 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 46
+2026-07-03 14:25:00.945 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 47
+2026-07-03 14:25:01.122 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 48
+2026-07-03 14:25:01.319 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 49
+2026-07-03 14:25:02.190 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 50
+2026-07-03 14:25:02.382 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 51
+2026-07-03 14:25:03.251 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 52
+2026-07-03 14:25:04.315 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 53
+2026-07-03 14:25:04.686 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 54
+2026-07-03 14:25:05.245 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 55
+2026-07-03 14:25:05.849 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 56
+2026-07-03 14:25:06.019 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 57
+2026-07-03 14:25:06.480 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 58
+2026-07-03 14:25:07.239 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 59
+2026-07-03 14:25:07.648 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 60
+2026-07-03 14:25:08.044 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 61
+2026-07-03 14:25:08.540 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 62
+2026-07-03 14:25:11.446 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 63
+2026-07-03 14:25:13.208 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 64
+2026-07-03 14:25:14.542 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 65
+2026-07-03 14:25:15.005 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 66
+2026-07-03 14:25:17.176 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 67
+2026-07-03 14:25:17.846 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 68
+2026-07-03 14:25:18.113 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 69
+2026-07-03 14:25:18.816 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 70
+2026-07-03 14:25:20.044 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 71
+2026-07-03 14:25:21.706 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 72
+2026-07-03 14:25:22.368 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 73
+2026-07-03 14:25:23.542 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 74
+2026-07-03 14:25:27.637 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 75
+2026-07-03 14:25:29.228 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 76
+2026-07-03 14:25:29.822 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 77
+2026-07-03 14:25:33.168 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 78
+2026-07-03 14:25:34.588 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 79
+2026-07-03 14:25:36.557 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 80
+2026-07-03 14:25:44.591 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 81
+2026-07-03 14:25:47.551 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 82
+2026-07-03 14:25:48.973 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 83
+2026-07-03 14:25:50.347 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 84
+2026-07-03 14:25:53.618 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 85
+2026-07-03 14:26:01.488 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 86
+2026-07-03 14:26:04.415 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 87
+2026-07-03 14:26:04.876 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 88
+2026-07-03 14:26:05.249 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 89
+2026-07-03 14:26:06.440 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 90
+2026-07-03 14:26:26.499 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 91
+2026-07-03 14:26:28.102 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 92
+2026-07-03 14:26:36.801 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 93
+2026-07-03 14:26:37.660 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 94
+2026-07-03 14:26:40.002 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 95
+2026-07-03 14:26:42.866 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 96
+2026-07-03 14:26:56.907 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 97
+2026-07-03 14:26:57.854 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 98
+2026-07-03 14:26:58.456 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 99
+2026-07-03 14:27:08.431 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 100
+2026-07-03 14:27:10.393 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 101
+2026-07-03 14:27:35.642 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 102
+2026-07-03 14:27:47.094 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 103
+2026-07-03 14:27:47.387 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 104
+2026-07-03 14:27:48.109 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 105
+2026-07-03 14:27:48.902 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 106
+2026-07-03 14:27:50.498 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 107
+2026-07-03 14:27:57.666 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 108
+2026-07-03 14:27:59.881 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 109
+2026-07-03 14:28:01.926 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 110
+2026-07-03 14:28:07.251 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 111
+2026-07-03 14:28:11.677 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 112
+2026-07-03 14:28:12.812 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 113
+2026-07-03 14:28:13.484 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 114
+2026-07-03 14:28:16.290 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 115
+2026-07-03 14:28:18.183 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 116
+2026-07-03 14:28:36.401 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 117
+2026-07-03 14:28:46.039 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 118
+2026-07-03 14:28:47.367 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 119
+2026-07-03 14:28:47.527 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 120
+2026-07-03 14:28:55.729 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 121
+2026-07-03 14:29:06.022 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 122
+2026-07-03 14:29:22.560 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 123
+2026-07-03 14:29:24.277 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 124
+2026-07-03 14:29:25.483 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 125
+2026-07-03 14:29:31.479 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 126
+2026-07-03 14:29:32.478 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 127
+2026-07-03 14:29:35.704 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 128
+2026-07-03 14:29:35.981 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 129
+2026-07-03 14:29:36.603 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 130
+2026-07-03 14:29:36.878 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 131
+2026-07-03 14:29:46.900 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 132
+2026-07-03 14:29:55.702 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 133
+2026-07-03 14:29:59.530 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 134
+2026-07-03 14:30:25.042 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 135
+2026-07-03 14:30:29.650 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 136
+2026-07-03 14:30:30.494 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 137
+2026-07-03 14:30:53.339 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 138
+2026-07-03 14:30:58.031 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 139
+2026-07-03 14:31:22.706 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 140
+2026-07-03 14:31:39.827 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 141
+2026-07-03 14:31:42.954 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 142
+2026-07-03 14:37:47.730 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: squat
+2026-07-03 14:37:47.733 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'knee_avg' | up>160° down<100°
+2026-07-03 14:38:19.882 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 1
+2026-07-03 14:38:24.345 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 2
+2026-07-03 14:38:25.278 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 3
+2026-07-03 14:38:25.413 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 4
+2026-07-03 14:38:25.545 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 5
+2026-07-03 14:38:31.842 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 6
+2026-07-03 14:38:38.473 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 7
+2026-07-03 14:38:39.139 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 8
+2026-07-03 14:38:40.674 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 9
+2026-07-03 14:38:51.537 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 10
+2026-07-03 14:38:54.047 | INFO     | exercises.exercise_manager:__init__:24 - Exercise evaluator loaded: pushup
+2026-07-03 14:38:54.047 | INFO     | feedback.rep_counter:__init__:40 - RepCounter: tracking 'left_elbow' | up>155° down<95°
+2026-07-03 14:38:58.264 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 1
+2026-07-03 14:39:14.995 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 2
+2026-07-03 14:39:18.593 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 3
+2026-07-03 14:39:18.793 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 4
+2026-07-03 14:39:21.573 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 5
+2026-07-03 14:39:22.796 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 6
+2026-07-03 14:39:31.121 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 7
+2026-07-03 14:39:31.513 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 8
+2026-07-03 14:39:32.115 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 9
+2026-07-03 14:39:32.646 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 10
+2026-07-03 14:39:32.844 | INFO     | feedback.rep_counter:update:55 - Rep completed! Total: 11

@@ -1,0 +1,23 @@
+# Core CV & Pose Estimation
+opencv-python>=4.8.0
+ultralytics>=8.0.0       # YOLOv8 Pose
+
+# Numerical / ML
+numpy>=1.24.0
+scikit-learn>=1.3.0
+torch>=2.0.0             # For LSTM model (Phase 3)
+pandas>=2.0.0
+
+# Audio feedback
+pyttsx3>=2.90            # Offline TTS (no internet needed)
+# gTTS>=2.3.0            # Alternative: Google TTS (needs internet)
+
+# UI options (use one)
+streamlit>=1.28.0        # Recommended: fast web UI
+
+# Data storage
+# sqlite3 is built-in to Python
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0            # Better logging than print()
